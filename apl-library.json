@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp_evie",
+  "package": "whatsapp-evie",
+  "version": "1.0.0",
+  "title": "مكتبة whatsapp_evie — مكتبة scripts للغة APL للغة APL",
+  "description": "مكتبة scripts للغة APL. كلمات عربية للغة APL تلف حزمة scripts.",
+  "entry": "whatsapp_evie_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "whatsapp-evie"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "whatsapp_evie"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-whatsapp_evie"
+}
